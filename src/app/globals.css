@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-inter), "SF Pro Display", "SF Pro Text", "Helvetica Neue", sans-serif;
+  --color-bb-black: #0B0A09;
+  --color-bb-matcha: #88B04B;
+  --color-bb-crema: #D4A373;
+}
+
+@layer base {
+  :root {
+    --background: #0B0A09;
+    --foreground: #fcfcfc;
+  }
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: var(--font-sans);
+  overscroll-behavior: none;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.glass-nav {
+  background: rgba(11, 10, 9, 0.8);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(212, 163, 115, 0.1); /* Subtle Crema line */
+}
+
+.text-glow {
+  text-shadow: 0 0 30px rgba(136, 176, 75, 0.15); /* Matcha glow */
+}
+
+.cta-glow {
+  box-shadow: 0 0 15px rgba(212, 163, 115, 0);
+  transition: box-shadow 0.3s ease;
+}
+
+.cta-glow:hover {
+  box-shadow: 0 0 20px rgba(212, 163, 115, 0.3);
+}
+
+.gradient-text-accent {
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-image: linear-gradient(to bottom, #ffffff, #D4A373);
+}
